@@ -160,7 +160,7 @@
       el.append(h('h2', {}, p.name));
       el.append(h('div', { class: 'grid' }, U.modules.filter(m => m.part === pk).map(m => tile('#/m/' + m.id, m.title, m.sub, pk))));
     }
-    el.append(h('footer', { html: 'Property data: water/steam (IAPWS-95) and refrigerants from Helmholtz-energy equations of state (generated with CoolProp); ideal-gas species from NASA 7-coefficient polynomials (GRI-Mech 3.0, via Cantera). Built for students of Mechanical Engineering, MITE Moodbidri.' }));
+    el.append(h('footer', { html: 'Property data: water/steam (IAPWS-95) and refrigerants from Helmholtz-energy equations of state (generated with CoolProp); ideal-gas species from NASA 7-coefficient polynomials (GRI-Mech 3.0, via Cantera). © 2026 Dr. Vignesh Nayak Ullal. All rights reserved.' }));
   };
   const tile = (href, t, d, part) => h('a', { class: 'card tile', href }, part ? h('span', { class: 'tag ' + part }, U.parts[part].name) : null, h('h3', {}, t), h('p', {}, d || ''));
 

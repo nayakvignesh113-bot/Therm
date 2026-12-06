@@ -1,6 +1,6 @@
 # Thermo · Heat · Mass — interactive engineering companion
 
-An interactive website for **thermodynamics, heat transfer and mass transfer**, built for Mechanical Engineering students at MITE, Moodbidri. Static site (no build step), runs on GitHub Pages.
+An interactive website for **thermodynamics, heat transfer and mass transfer** for Mechanical Engineering students. Static site (no build step), runs on GitHub Pages.
 
 ## What is inside
 
@@ -37,4 +37,4 @@ tools/gen_data.py   regenerates js/data from CoolProp + Cantera
 ```
 
 ## Licence
-Content and code © Dr. Vignesh Nayak Ullal, MITE. KaTeX is MIT-licensed (see `vendor/katex/LICENSE`).
+Content and code © 2026 Dr. Vignesh Nayak Ullal. All rights reserved; see `LICENSE`. KaTeX is MIT-licensed (see `vendor/katex/LICENSE`).
